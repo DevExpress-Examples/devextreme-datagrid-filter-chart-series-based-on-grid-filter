@@ -9,7 +9,7 @@ import Chart, { ArgumentAxis, Label, Series } from 'devextreme-react/chart';
 import query from 'devextreme/data/query';
 import type { Order } from './types';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 
 const orders: Order[] = [
   {
